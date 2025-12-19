@@ -25,6 +25,7 @@ JWT_SECRET=your_jwt_secret_key_here
 ## Swagger
 
 You can run ```swag init``` to have swagger documentation generated.
+```http://localhost:3000/swagger```
 
 ## Run
 
